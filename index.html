@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Number Guessing Game</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <main class="card">
+    <h1>🎯 Number Guessing Game</h1>
+
+    <section id="setup">
+      <p class="muted">Pick a difficulty to start</p>
+      <div class="levels" id="levels"></div>
+    </section>
+
+    <section id="game" hidden>
+      <p id="rangeText" class="range"></p>
+      <div id="dots" class="dots" aria-label="Attempts left"></div>
+
+      <div class="row">
+        <input id="guessInput" type="number" inputmode="numeric" placeholder="Your guess" autocomplete="off">
+        <button id="guessBtn">Guess</button>
+      </div>
+
+      <p id="feedback" class="feedback" role="status" aria-live="polite"></p>
+      <div id="history" class="history"></div>
+      <button id="newBtn" class="ghost" hidden>Play again</button>
+    </section>
+
+    <section class="stats">
+      <h2>Your stats</h2>
+      <table id="statsTable"></table>
+      <button id="resetBtn" class="link">Reset stats</button>
+    </section>
+  </main>
+  <script src="script.js"></script>
+</body>
+</html>
